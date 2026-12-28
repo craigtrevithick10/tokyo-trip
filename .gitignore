@@ -3,3 +3,5 @@
 !index.html
 !.gitignore
 !.nojekyll
+# encrypted Japan Trip app update, approved by Craig 29 Dec 2026
+!trip-update.trip
