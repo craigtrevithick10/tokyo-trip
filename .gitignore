@@ -5,3 +5,9 @@
 !.nojekyll
 # encrypted Japan Trip app update, approved by Craig 29 Dec 2026
 !trip-update.trip
+# passcode-locked iPhone page, approved by Craig 30 Dec 2026. iphone.trip is encrypted.
+!boot.js
+!sw.js
+!manifest.webmanifest
+!icon.png
+!iphone.trip
